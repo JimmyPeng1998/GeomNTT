@@ -24,7 +24,7 @@ A Matlab solver for optimization on NTT tensors
 
 ## Copyright
 
-Copyright (C) 2023, Bin Gao, Renfeng Peng, Ya-xiang Yuan.
+Copyright (C) 2025, Renfeng Peng, Chengkai Zhu, Bin Gao, Xin Wang, Ya-xiang Yuan.
 
 This solver is based on third-party packages [TTeMPS Toolbox](https://www.epfl.ch/labs/anchp/index-html/software/ttemps/), [Manopt v7.1.0](https://www.manopt.org) and [Tensor Toolbox for MATLAB v3.4](https://gitlab.com/tensors/tensor_toolbox/-/releases/v3.4).
 
